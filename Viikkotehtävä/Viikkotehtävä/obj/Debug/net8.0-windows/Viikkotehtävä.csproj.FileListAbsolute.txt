@@ -1,0 +1,51 @@
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.exe
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.deps.json
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.runtimeconfig.json
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.Form1.resources
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.OmaKomponentti.resources
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.GenerateResource.cache
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfoInputs.cache
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfo.cs
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.CoreCompileInputs.cache
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\refint\Viikkotehtävä.dll
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.genruntimeconfig.cache
+C:\Users\k0008451\Desktop\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\ref\Viikkotehtävä.dll
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.exe
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.deps.json
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.runtimeconfig.json
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.Form1.resources
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.OmaKomponentti.resources
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.GenerateResource.cache
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfoInputs.cache
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfo.cs
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.CoreCompileInputs.cache
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\refint\Viikkotehtävä.dll
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.genruntimeconfig.cache
+C:\Users\Osku\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\ref\Viikkotehtävä.dll
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.exe
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.deps.json
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.runtimeconfig.json
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\bin\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.Form1.resources
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.OmaKomponentti.resources
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.GenerateResource.cache
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfoInputs.cache
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.AssemblyInfo.cs
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.csproj.CoreCompileInputs.cache
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.dll
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\refint\Viikkotehtävä.dll
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.pdb
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\Viikkotehtävä.genruntimeconfig.cache
+C:\Users\nurme\OneDrive - Epedu O365\Olio-ohjelmointi\Viikkotehtävä\Viikkotehtävä\Viikkotehtävä\obj\Debug\net8.0-windows\ref\Viikkotehtävä.dll
